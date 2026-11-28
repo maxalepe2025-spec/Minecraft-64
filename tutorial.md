@@ -1,2 +1,3 @@
 Press L and R to control
-uhhh... That is all!
+Press Y to eat
+Thats all LOL
